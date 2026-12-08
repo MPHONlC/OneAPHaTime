@@ -1,4 +1,4 @@
-### Version 2026.11.12.16.46 [ November 12th 2026 ]
+### Version 2026.12.08.22.04 [ December 8th 2026 ]
 *   **Storage:**
     *   Added Use Items When Storage Closes; off just withdraws, leaving items in your backpack unused.
 *   **Keybinds:**

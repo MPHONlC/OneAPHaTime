@@ -1,4 +1,4 @@
-### Version 2026.11.12.16.46 <sub>*(11/12/2026)*</sub>
+### Version 2026.12.08.22.04 <sub>*(12/08/2026)*</sub>
 
 #### Storage
 * Added Use Items When Storage Closes; off just withdraws, leaving items in your backpack
