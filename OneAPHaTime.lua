@@ -978,7 +978,7 @@ local function PanelHeader()
 		name = "|c9CD04COne APH a Time|r",
 		displayName = "|c00FFFFOne APH a Time|r",
 		author = "|ca500f3A|r|cb400e6P|r|cc300daH|r|cd200cdO|r|ce100c1NlC|r",
-		version = "2026.12.08.22.31",
+		version = "2026.12.08.22.55",
 		registerForRefresh = true,
 		website = LINKS.website,
 		feedback = LINKS.feedback,
