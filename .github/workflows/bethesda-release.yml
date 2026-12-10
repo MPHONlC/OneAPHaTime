@@ -84,10 +84,10 @@ jobs:
         with:
           addon_name: 'OneAPHaTime'
 
-      - name: Build addon zip (excludes anything in .build-ignore)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/OneAPHaTime
-          rsync -a --exclude-from=.build-ignore --exclude='.*' --exclude='__*' ./ /tmp/build/OneAPHaTime/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/OneAPHaTime
           cd /tmp/build && zip -r OneAPHaTime-${{ steps.version.outputs.display_version }}.zip OneAPHaTime
           echo "zip_file=/tmp/build/OneAPHaTime-${{ steps.version.outputs.display_version }}.zip" >> "$GITHUB_ENV"
 
