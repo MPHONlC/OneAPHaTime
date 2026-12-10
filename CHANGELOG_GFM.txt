@@ -1,0 +1,14 @@
+### Version 2026.11.12.16.46 <sub>*(11/12/2026)*</sub>
+
+#### Storage
+* Added Use Items When Storage Closes; off just withdraws, leaving items in your backpack
+  unused.
+
+#### Keybinds
+* Fixed both keys throwing a Lua error without <kbd>LibAPH</kbd> installed.
+
+#### Settings Menu
+* Added links at the end of the settings on console. (Website, Feedback, Translation and
+  Donate)
+* Added <kbd>Bug Report</kbd> button at the top of the settings.
+* Section titles and buttons are coloured.

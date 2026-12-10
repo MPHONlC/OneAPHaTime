@@ -1,0 +1,31 @@
+[b][COLOR="Orange"]Version 2026.11.12.16.46[/COLOR]: [COLOR="Gray"][i](11/12/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Storage:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Use Items When Storage Closes; off just withdraws[/COLOR], leaving items in your backpack unused.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Keybinds:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="#FF6347"]Fixed[/COLOR] both keys throwing a Lua error without [COLOR="#FF69B4"]LibAPH[/COLOR] installed.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Settings Menu:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]links at the end[/COLOR] of the settings on [COLOR="#FF69B4"]console[/COLOR]. [COLOR="Gray"][i](Website, Feedback, Translation and Donate)[/i][/COLOR]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Bug Report[/COLOR] button at the top of the settings.
+[*] Section titles and buttons are coloured.
+[/LIST]
+
+[b][COLOR="Orange"]Version 2026.10.18.01.41[/COLOR]: [COLOR="Gray"][i](10/18/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Technical Style & Logic:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="#1E90FF"]Updated[/COLOR] Global table to a longer one. [COLOR="Gray"][i](NOTE: user settings will start over to defaults.)[/i][/COLOR]
+[/LIST]
+
+[b][COLOR="Orange"]Version 2026.10.07.17.24[/COLOR]: [COLOR="Gray"][i](10/07/2026)[/i][/COLOR][/b]
+
+[LIST]
+[*] Initial public release.
+[/LIST]
